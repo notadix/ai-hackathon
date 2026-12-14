@@ -170,7 +170,10 @@ describe('plan review', () => {
   })
 
   it('writes the report', () => {
-    if (REPORT) writeFileSync(REPORT, out.join('\n'))
-    expect(existsSync(REPORT)).toBe(true)
+    if (REPORT) {
+      writeFileSync(REPORT, out.join('\n'))
+      expect(existsSync(REPORT)).toBe(true)
+    }
+    expect(out.length).toBeGreaterThan(0)
   })
 })
