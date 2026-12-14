@@ -1,0 +1,9 @@
+*.log
+.env
+.env.local
+data
+dist
+node_modules
+.claude
+.vitest
+*.tmp.*

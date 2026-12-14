@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#09090b" />
+    <title>Cadence | Study plans that explain themselves</title>
+    <meta name="description" content="An explainable study planner that prioritises by mastery, importance and time left, and never schedules more than you can give." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23ededed'/%3E%3Cpath d='M9 20c3-8 5-8 7 0s4 8 7 0' stroke='%2309090b' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <script>
+      try {
+        var t = JSON.parse(localStorage.getItem('cadence-v1') || '{}').state || {};
+        var mode = t.themeMode || t.theme || 'dark';
+        if (mode === 'system') mode = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.dataset.theme = mode;
+        if (t.density === 'compact') document.documentElement.dataset.density = 'compact';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
